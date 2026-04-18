@@ -8,11 +8,11 @@ Durante la hackaton de Omegahack, estaremos usando la metodologia de Desing thin
 
 # Insights:
 
-Proceso inicial:
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/573e9c3a-cf48-4a89-80ad-fd9695d89c53" />
+## Proceso inicial:
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/573e9c3a-cf48-4a89-80ad-fd9695d89c53" />
 
 
-Digitalizado:
+## Digitalizado:
 
 <img width="683" height="698" alt="image" src="https://github.com/user-attachments/assets/fc2a2378-9696-4d7d-9c5f-98e8888ead18" />
 
