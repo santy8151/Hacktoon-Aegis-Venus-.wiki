@@ -1,4 +1,4 @@
-Durante la hackaton de Omegahack, estaremos usando la metodologia de Desing thinking, iniciamos con un mapa de empatia.Que nos ayudara a tener el esquema del dise
+Durante la hackaton de Omegahack, estaremos usando la metodologia de Desing thinking, iniciamos con un mapa de empatía, desde acá se definen los problemas reales que debemos tener en cuenta para crear la solución. Este es entonces el esquema base que luego nos da los objetivos de prototipado.
 
 
 # mapa de empatia:
