@@ -1,0 +1,1 @@
+Durante la hackaton de la Omegahack, estaremos usando la metodologia de Desing thinking, iniciamos en la empatia con un mapa mental del problema, para 
