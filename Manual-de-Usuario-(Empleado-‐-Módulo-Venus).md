@@ -1,6 +1,6 @@
 Buena idea incluirlo, pero hay que redactarlo de forma correcta y profesional. No es tanto por “evitar SQL Injection” (eso se maneja en backend), sino por **reducir riesgos de seguridad en el MVP**.
 
-Te dejo el bloque listo para agregar en la sección de solución 👇
+Te dejo el bloque listo para agregar en la sección de solución
 
 ---
 
@@ -47,4 +47,4 @@ Si quieres lo dejamos aún más fuerte para jurado con una frase tipo:
 
 > “La seguridad fue considerada desde el diseño, priorizando un MVP controlado y proyectando una arquitectura segura para producción.”
 
-Y si quieres también te puedo ayudar a meter **Supabase Auth bien integrado** para que lo tengas listo por si te preguntan 👀
+Y si quieres también te puedo ayudar a meter **Supabase Auth bien integrado** para que lo tengas listo por si te preguntan
