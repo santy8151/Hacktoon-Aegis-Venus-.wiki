@@ -137,7 +137,3 @@ Administración (Estructura de costos)
 Diseño de interfaz (Mockups)
 Backend
 Frontend
-
----
-
-Si quieres, puedo ayudarte a estructurar también las demás páginas de tu wiki para que todo quede consistente.
