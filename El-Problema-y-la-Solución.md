@@ -1,4 +1,4 @@
-# El Problema y la Solución
+
 
 ## 1. Contexto General
 
